@@ -1,0 +1,6 @@
+{
+  "name": "Jacutingos Robotics — CTN Asunción · Entrevista VEXcode V5",
+  "description": "Plataforma interactiva de entrevista para jueces del equipo Jacutingos Robotics (Colegio Técnico Nacional de Asunción, Paraguay, Temporada Bachillerato Técnico). Modelo 3D interactivo, lector de bitácora, decisiones técnicas, componentes y equipo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
